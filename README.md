@@ -12,7 +12,7 @@
 
 ### about
 
-BSIT student at PUP-Taguig, graduating October 2026. I build web apps from database to interface, and I've shipped systems that are live and in daily use. Comfortable with both the Laravel and the React/Next.js sides of a project, plus the deployment pipeline that gets it all running.
+BSIT student at PUP-Taguig, graduated October 2026. I build web apps from database to interface, and I've shipped systems that are live and in daily use. Comfortable with both the Laravel and the React/Next.js sides of a project, plus the deployment pipeline that gets it all running.
 
 ```
 currently learning → Next.js, advanced Laravel
